@@ -1,0 +1,24 @@
+[gd_scene format=3 uid="uid://76k8hq4ghn0q"]
+
+[ext_resource type="Texture2D" uid="uid://cf72xhbl4pytt" path="res://Didier.png" id="1_7waic"]
+[ext_resource type="Script" uid="uid://bsnqb01lspubo" path="res://scripts/ennemy.gd" id="1_614tr"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_7waic"]
+size = Vector2(75, 72)
+
+[node name="Ennemy" type="Area2D" unique_id=1949951095]
+script = ExtResource("1_614tr")
+
+[node name="Hitbox" type="CollisionShape2D" parent="." unique_id=987774835]
+position = Vector2(1.5, -2)
+shape = SubResource("RectangleShape2D_7waic")
+
+[node name="Image" type="Sprite2D" parent="." unique_id=404800011]
+texture = ExtResource("1_7waic")
+
+[node name="Label" type="Label" parent="." unique_id=847569054]
+offset_right = 40.0
+offset_bottom = 23.0
+
+[connection signal="area_entered" from="." to="." method="_on_area_entered"]
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]

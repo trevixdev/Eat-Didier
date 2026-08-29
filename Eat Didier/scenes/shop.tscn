@@ -1,0 +1,542 @@
+[gd_scene format=3 uid="uid://vsgrliku3vk0"]
+
+[ext_resource type="Script" uid="uid://u8yuy58qdp5u" path="res://scripts/shop.gd" id="1_1v8qu"]
+[ext_resource type="Texture2D" uid="uid://dy0728bjdatex" path="res://skins_background.webp" id="1_m4ofw"]
+[ext_resource type="Texture2D" uid="uid://c4oeiya3088u8" path="res://Player Skins/ClassicRoot.png" id="2_heatd"]
+[ext_resource type="Texture2D" uid="uid://ctlcl1hbltosb" path="res://Player Skins/GoldenRoot.png" id="3_1v8qu"]
+[ext_resource type="FontFile" uid="uid://bpuhep0se3ctx" path="res://font.ttf" id="4_44xle"]
+[ext_resource type="Texture2D" uid="uid://2cp6b5le53ti" path="res://AywenCoin.png" id="4_heatd"]
+[ext_resource type="Texture2D" uid="uid://dxbgx75nac078" path="res://Player Skins/DiamondRoot.png" id="5_44xle"]
+[ext_resource type="Texture2D" uid="uid://baek3ej3dp22q" path="res://Player Skins/SpaceRoot.png" id="6_24it5"]
+[ext_resource type="Texture2D" uid="uid://dvaauj7k6seau" path="res://Player Skins/FireRoot.png" id="6_m4ofw"]
+[ext_resource type="Texture2D" uid="uid://pj7glukqm02b" path="res://Player Skins/PixelRoot.png" id="7_7mqwv"]
+[ext_resource type="Texture2D" uid="uid://b7d5jddubh6ru" path="res://Player Skins/AppleRoot.png" id="7_ajxib"]
+[ext_resource type="Texture2D" uid="uid://dmndoneg13amr" path="res://Player Skins/4DRoot.png" id="8_y6sft"]
+[ext_resource type="PackedScene" uid="uid://wp88xjfgj474" path="res://scenes/money_display.tscn" id="13_24it5"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_heatd"]
+bg_color = Color(0.23418173, 0.71586543, 0, 1)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_1v8qu"]
+bg_color = Color(0.34116533, 0.99943715, 1.1551381e-06, 1)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_44xle"]
+bg_color = Color(0.09803922, 0.3529412, 0, 1)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_24it5"]
+bg_color = Color(0.34117648, 1, 0, 1)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_7mqwv"]
+bg_color = Color(0.09803922, 0.3529412, 0, 1)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_gobkm"]
+bg_color = Color(0.34117648, 1, 0, 1)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_j14q8"]
+bg_color = Color(0.09803922, 0.3529412, 0, 1)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_5u241"]
+bg_color = Color(0.34117648, 1, 0, 1)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_pqync"]
+bg_color = Color(0.09803922, 0.3529412, 0, 1)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_mihhf"]
+bg_color = Color(0.34117648, 1, 0, 1)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_5lclc"]
+bg_color = Color(0.09803922, 0.3529412, 0, 1)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_yuijs"]
+bg_color = Color(0.34117648, 1, 0, 1)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_aa4hd"]
+bg_color = Color(0.09803922, 0.3529412, 0, 1)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_68utx"]
+bg_color = Color(0.34117648, 1, 0, 1)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ru2r1"]
+bg_color = Color(0.09803922, 0.3529412, 0, 1)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_lxs01"]
+bg_color = Color(0.34117648, 1, 0, 1)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_6nbx6"]
+bg_color = Color(0.09803922, 0.3529412, 0, 1)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+
+[node name="Shop" type="Control" unique_id=1585468679]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_1v8qu")
+metadata/_edit_lock_ = true
+
+[node name="Background" type="TextureRect" parent="." unique_id=930629556]
+layout_mode = 0
+offset_right = 1158.0
+offset_bottom = 648.0
+texture = ExtResource("1_m4ofw")
+
+[node name="HBoxContainer" type="HBoxContainer" parent="." unique_id=1507064884]
+layout_mode = 0
+offset_left = 262.0
+offset_top = 52.0
+offset_right = 714.0
+offset_bottom = 557.0
+scale = Vector2(1.3551518, 1.3439696)
+theme_override_constants/separation = 300
+
+[node name="VBoxContainer" type="VBoxContainer" parent="HBoxContainer" unique_id=65497683]
+layout_mode = 2
+theme_override_constants/separation = 20
+
+[node name="ClassicRoot" type="TextureRect" parent="HBoxContainer/VBoxContainer" unique_id=1239927801]
+layout_mode = 2
+texture = ExtResource("2_heatd")
+
+[node name="Button" type="Button" parent="HBoxContainer/VBoxContainer/ClassicRoot" unique_id=162530359]
+layout_mode = 0
+offset_left = -120.28173
+offset_top = 30.04509
+offset_right = -2.3783417
+offset_bottom = 83.02135
+theme_override_fonts/font = ExtResource("4_44xle")
+theme_override_font_sizes/font_size = 30
+theme_override_styles/normal = SubResource("StyleBoxFlat_heatd")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_1v8qu")
+theme_override_styles/hover = SubResource("StyleBoxFlat_44xle")
+text = "équiper"
+alignment = 2
+
+[node name="TextureRect" type="ColorRect" parent="HBoxContainer/VBoxContainer/ClassicRoot" unique_id=849888037]
+layout_mode = 0
+offset_left = 72.31661
+offset_top = 31.994774
+offset_right = 193.33627
+offset_bottom = 91.51993
+color = Color(0, 0, 0, 1)
+
+[node name="Label" type="Label" parent="HBoxContainer/VBoxContainer/ClassicRoot" unique_id=1381487016]
+layout_mode = 0
+offset_left = 73.05455
+offset_top = 29.018486
+offset_right = 194.81216
+offset_bottom = 88.01849
+theme_override_fonts/font = ExtResource("4_44xle")
+theme_override_font_sizes/font_size = 20
+text = "Classic Root
+1A/s"
+
+[node name="GoldenRoot" type="TextureRect" parent="HBoxContainer/VBoxContainer" unique_id=1788788875]
+layout_mode = 2
+texture = ExtResource("3_1v8qu")
+
+[node name="Button" type="Button" parent="HBoxContainer/VBoxContainer/GoldenRoot" unique_id=1697898712]
+layout_mode = 0
+offset_left = -115.116264
+offset_top = 30.04509
+offset_right = -0.03400421
+offset_bottom = 83.02135
+theme_override_fonts/font = ExtResource("4_44xle")
+theme_override_font_sizes/font_size = 30
+theme_override_styles/normal = SubResource("StyleBoxFlat_heatd")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_24it5")
+theme_override_styles/hover = SubResource("StyleBoxFlat_7mqwv")
+text = "200"
+alignment = 2
+
+[node name="Coin" type="TextureRect" parent="HBoxContainer/VBoxContainer/GoldenRoot/Button" unique_id=1761192371]
+layout_mode = 0
+offset_left = 3.689598
+offset_top = 2.232193
+offset_right = 64.689606
+offset_bottom = 69.23219
+scale = Vector2(0.7, 0.7)
+texture = ExtResource("4_heatd")
+
+[node name="ColorRect" type="ColorRect" parent="HBoxContainer/VBoxContainer/GoldenRoot" unique_id=191275992]
+layout_mode = 0
+offset_left = 72.31661
+offset_top = 31.994766
+offset_right = 193.33627
+offset_bottom = 91.80243
+color = Color(0, 0, 0, 1)
+
+[node name="Label" type="Label" parent="HBoxContainer/VBoxContainer/GoldenRoot" unique_id=1167299951]
+layout_mode = 0
+offset_left = 73.05455
+offset_top = 29.018494
+offset_right = 194.81216
+offset_bottom = 88.01849
+theme_override_fonts/font = ExtResource("4_44xle")
+theme_override_font_sizes/font_size = 20
+text = "Golden Root
+5A/s"
+
+[node name="DiamondRoot" type="TextureRect" parent="HBoxContainer/VBoxContainer" unique_id=1209060318]
+layout_mode = 2
+texture = ExtResource("5_44xle")
+
+[node name="Button" type="Button" parent="HBoxContainer/VBoxContainer/DiamondRoot" unique_id=1159825263]
+layout_mode = 0
+offset_left = -116.59212
+offset_top = 30.04509
+offset_right = -0.03400421
+offset_bottom = 83.02135
+theme_override_fonts/font = ExtResource("4_44xle")
+theme_override_font_sizes/font_size = 30
+theme_override_styles/normal = SubResource("StyleBoxFlat_heatd")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_gobkm")
+theme_override_styles/hover = SubResource("StyleBoxFlat_j14q8")
+text = "1K"
+alignment = 2
+
+[node name="Coin" type="TextureRect" parent="HBoxContainer/VBoxContainer/DiamondRoot/Button" unique_id=888086984]
+layout_mode = 0
+offset_left = 3.689598
+offset_top = 2.232193
+offset_right = 64.689606
+offset_bottom = 69.23219
+scale = Vector2(0.7, 0.7)
+texture = ExtResource("4_heatd")
+
+[node name="TextureRect" type="ColorRect" parent="HBoxContainer/VBoxContainer/DiamondRoot" unique_id=1152689180]
+layout_mode = 0
+offset_left = 72.31661
+offset_top = 31.994751
+offset_right = 217.68777
+offset_bottom = 89.85275
+color = Color(0, 0, 0, 1)
+
+[node name="Label" type="Label" parent="HBoxContainer/VBoxContainer/DiamondRoot" unique_id=1762136346]
+layout_mode = 0
+offset_left = 73.05455
+offset_top = 29.018478
+offset_right = 212.05455
+offset_bottom = 88.01848
+theme_override_fonts/font = ExtResource("4_44xle")
+theme_override_font_sizes/font_size = 20
+text = "Diamond Root
+25A/s"
+
+[node name="SpaceRoot" type="TextureRect" parent="HBoxContainer/VBoxContainer" unique_id=441633778]
+layout_mode = 2
+texture = ExtResource("6_24it5")
+
+[node name="Button" type="Button" parent="HBoxContainer/VBoxContainer/SpaceRoot" unique_id=1472950456]
+layout_mode = 0
+offset_left = -118.80588
+offset_top = 30.04509
+offset_right = -0.03400421
+offset_bottom = 83.02135
+theme_override_fonts/font = ExtResource("4_44xle")
+theme_override_font_sizes/font_size = 30
+theme_override_styles/normal = SubResource("StyleBoxFlat_heatd")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_5u241")
+theme_override_styles/hover = SubResource("StyleBoxFlat_pqync")
+text = "6K"
+alignment = 2
+
+[node name="Coin" type="TextureRect" parent="HBoxContainer/VBoxContainer/SpaceRoot/Button" unique_id=1340462212]
+layout_mode = 0
+offset_left = 3.689598
+offset_top = 2.232193
+offset_right = 64.689606
+offset_bottom = 69.23219
+scale = Vector2(0.7, 0.7)
+texture = ExtResource("4_heatd")
+
+[node name="TextureRect" type="ColorRect" parent="HBoxContainer/VBoxContainer/SpaceRoot" unique_id=1541631038]
+layout_mode = 0
+offset_left = 79.69586
+offset_top = 32.20169
+offset_right = 191.86041
+offset_bottom = 90.135254
+color = Color(0, 0, 0, 1)
+
+[node name="Label" type="Label" parent="HBoxContainer/VBoxContainer/SpaceRoot" unique_id=1864563041]
+layout_mode = 0
+offset_left = 82.64754
+offset_top = 29.121979
+offset_right = 190.38457
+offset_bottom = 88.12198
+theme_override_fonts/font = ExtResource("4_44xle")
+theme_override_font_sizes/font_size = 20
+text = "Space Root
+125A:s"
+
+[node name="VBoxContainer2" type="VBoxContainer" parent="HBoxContainer" unique_id=2084849517]
+layout_mode = 2
+theme_override_constants/separation = 20
+
+[node name="PixelRoot" type="TextureRect" parent="HBoxContainer/VBoxContainer2" unique_id=1478797212]
+layout_mode = 2
+texture = ExtResource("7_7mqwv")
+
+[node name="Button" type="Button" parent="HBoxContainer/VBoxContainer2/PixelRoot" unique_id=620136389]
+layout_mode = 0
+offset_left = -118.80588
+offset_top = 30.04509
+offset_right = -0.03400421
+offset_bottom = 83.02135
+theme_override_fonts/font = ExtResource("4_44xle")
+theme_override_font_sizes/font_size = 30
+theme_override_styles/normal = SubResource("StyleBoxFlat_heatd")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_mihhf")
+theme_override_styles/hover = SubResource("StyleBoxFlat_5lclc")
+text = "42K"
+alignment = 2
+
+[node name="Coin" type="TextureRect" parent="HBoxContainer/VBoxContainer2/PixelRoot/Button" unique_id=62185482]
+layout_mode = 0
+offset_left = 3.689598
+offset_top = 2.232193
+offset_right = 64.689606
+offset_bottom = 69.23219
+scale = Vector2(0.7, 0.7)
+texture = ExtResource("4_heatd")
+
+[node name="TextureRect" type="ColorRect" parent="HBoxContainer/VBoxContainer2/PixelRoot" unique_id=789724785]
+layout_mode = 0
+offset_left = 79.69586
+offset_top = 27.737291
+offset_right = 191.86041
+offset_bottom = 91.51993
+color = Color(0, 0, 0, 1)
+
+[node name="Label" type="Label" parent="HBoxContainer/VBoxContainer2/PixelRoot" unique_id=143330819]
+layout_mode = 0
+offset_left = 82.64754
+offset_top = 25.401615
+offset_right = 190.38457
+offset_bottom = 84.40163
+theme_override_fonts/font = ExtResource("4_44xle")
+theme_override_font_sizes/font_size = 20
+text = "Pixel Root
+625A/s"
+
+[node name="FireRoot" type="TextureRect" parent="HBoxContainer/VBoxContainer2" unique_id=400498943]
+layout_mode = 2
+texture = ExtResource("6_m4ofw")
+
+[node name="Button" type="Button" parent="HBoxContainer/VBoxContainer2/FireRoot" unique_id=1514478646]
+layout_mode = 0
+offset_left = -118.80588
+offset_top = 30.04509
+offset_right = -0.03400421
+offset_bottom = 83.02135
+theme_override_fonts/font = ExtResource("4_44xle")
+theme_override_font_sizes/font_size = 30
+theme_override_styles/normal = SubResource("StyleBoxFlat_heatd")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_yuijs")
+theme_override_styles/hover = SubResource("StyleBoxFlat_aa4hd")
+text = "336K"
+alignment = 2
+
+[node name="Coin" type="TextureRect" parent="HBoxContainer/VBoxContainer2/FireRoot/Button" unique_id=746616527]
+layout_mode = 0
+offset_left = 3.689598
+offset_top = 2.232193
+offset_right = 64.689606
+offset_bottom = 69.23219
+scale = Vector2(0.7, 0.7)
+texture = ExtResource("4_heatd")
+
+[node name="TextureRect" type="ColorRect" parent="HBoxContainer/VBoxContainer2/FireRoot" unique_id=33641575]
+layout_mode = 0
+offset_left = 79.69586
+offset_top = 27.737297
+offset_right = 191.86041
+offset_bottom = 85.84992
+color = Color(0, 0, 0, 1)
+
+[node name="Label" type="Label" parent="HBoxContainer/VBoxContainer2/FireRoot" unique_id=2124230697]
+layout_mode = 0
+offset_left = 82.64754
+offset_top = 25.401627
+offset_right = 190.38457
+offset_bottom = 84.40163
+theme_override_fonts/font = ExtResource("4_44xle")
+theme_override_font_sizes/font_size = 20
+text = "Fire Root
+3125A/s"
+
+[node name="AppleRoot" type="TextureRect" parent="HBoxContainer/VBoxContainer2" unique_id=225562325]
+layout_mode = 2
+texture = ExtResource("7_ajxib")
+
+[node name="Button" type="Button" parent="HBoxContainer/VBoxContainer2/AppleRoot" unique_id=50020448]
+layout_mode = 0
+offset_left = -118.80588
+offset_top = 30.04509
+offset_right = -0.03400421
+offset_bottom = 83.02135
+theme_override_fonts/font = ExtResource("4_44xle")
+theme_override_font_sizes/font_size = 30
+theme_override_styles/normal = SubResource("StyleBoxFlat_heatd")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_68utx")
+theme_override_styles/hover = SubResource("StyleBoxFlat_ru2r1")
+text = "3M"
+alignment = 2
+
+[node name="Coin" type="TextureRect" parent="HBoxContainer/VBoxContainer2/AppleRoot/Button" unique_id=174056528]
+layout_mode = 0
+offset_left = 3.689598
+offset_top = 2.232193
+offset_right = 64.689606
+offset_bottom = 69.23219
+scale = Vector2(0.7, 0.7)
+texture = ExtResource("4_heatd")
+
+[node name="TextureRect" type="ColorRect" parent="HBoxContainer/VBoxContainer2/AppleRoot" unique_id=562063135]
+layout_mode = 0
+offset_left = 79.69586
+offset_top = 26.993248
+offset_right = 191.86041
+offset_bottom = 86.87652
+color = Color(0, 0, 0, 1)
+
+[node name="Label" type="Label" parent="HBoxContainer/VBoxContainer2/AppleRoot" unique_id=447399003]
+layout_mode = 0
+offset_left = 82.64754
+offset_top = 25.401627
+offset_right = 190.38457
+offset_bottom = 84.40163
+theme_override_fonts/font = ExtResource("4_44xle")
+theme_override_font_sizes/font_size = 20
+text = "Apple Root
+15625A/s"
+
+[node name="4DRoot" type="TextureRect" parent="HBoxContainer/VBoxContainer2" unique_id=1246126149]
+layout_mode = 2
+texture = ExtResource("8_y6sft")
+
+[node name="Button" type="Button" parent="HBoxContainer/VBoxContainer2/4DRoot" unique_id=611227585]
+layout_mode = 0
+offset_left = -118.80588
+offset_top = 30.04509
+offset_right = -0.03400421
+offset_bottom = 83.02135
+theme_override_fonts/font = ExtResource("4_44xle")
+theme_override_font_sizes/font_size = 30
+theme_override_styles/normal = SubResource("StyleBoxFlat_heatd")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_lxs01")
+theme_override_styles/hover = SubResource("StyleBoxFlat_6nbx6")
+text = "30M"
+alignment = 2
+
+[node name="Coin" type="TextureRect" parent="HBoxContainer/VBoxContainer2/4DRoot/Button" unique_id=1030905924]
+layout_mode = 0
+offset_left = 3.689598
+offset_top = 2.232193
+offset_right = 64.689606
+offset_bottom = 69.23219
+scale = Vector2(0.7, 0.7)
+texture = ExtResource("4_heatd")
+
+[node name="ColorRect" type="ColorRect" parent="HBoxContainer/VBoxContainer2/4DRoot" unique_id=1451629096]
+layout_mode = 0
+offset_left = 79.69586
+offset_top = 26.249168
+offset_right = 191.86041
+offset_bottom = 86.41491
+color = Color(0, 0, 0, 1)
+
+[node name="Label" type="Label" parent="HBoxContainer/VBoxContainer2/4DRoot" unique_id=261714845]
+layout_mode = 0
+offset_left = 82.64754
+offset_top = 25.401611
+offset_right = 190.38457
+offset_bottom = 84.40161
+theme_override_fonts/font = ExtResource("4_44xle")
+theme_override_font_sizes/font_size = 20
+text = "4D Root
+78125A/s"
+
+[node name="MoneyDisplay" parent="." unique_id=51668300 instance=ExtResource("13_24it5")]
+layout_mode = 0
+offset_left = 523.0
+offset_top = 1.0
+offset_right = 523.0
+offset_bottom = 1.0
+
+[connection signal="pressed" from="HBoxContainer/VBoxContainer/ClassicRoot/Button" to="." method="_on_classic_root_button_pressed"]
+[connection signal="pressed" from="HBoxContainer/VBoxContainer/GoldenRoot/Button" to="." method="_on_golden_root_button_pressed"]
+[connection signal="pressed" from="HBoxContainer/VBoxContainer/DiamondRoot/Button" to="." method="_on_diamond_root_button_pressed"]
+[connection signal="pressed" from="HBoxContainer/VBoxContainer/SpaceRoot/Button" to="." method="_on_space_root_button_pressed"]
+[connection signal="pressed" from="HBoxContainer/VBoxContainer2/PixelRoot/Button" to="." method="_on_pixel_root_button_pressed"]
+[connection signal="pressed" from="HBoxContainer/VBoxContainer2/FireRoot/Button" to="." method="_on_fire_root_button_pressed"]
+[connection signal="pressed" from="HBoxContainer/VBoxContainer2/AppleRoot/Button" to="." method="_on_apple_root_button_pressed"]
+[connection signal="pressed" from="HBoxContainer/VBoxContainer2/4DRoot/Button" to="." method="_on_fourd_root_button_pressed"]

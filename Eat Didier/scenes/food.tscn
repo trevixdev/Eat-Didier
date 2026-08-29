@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://cu0xfrr2h5uy4"]
+
+[ext_resource type="Script" uid="uid://cab2e7auuc832" path="res://scripts/food.gd" id="1_xven1"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_2glmo"]
+size = Vector2(16, 16)
+
+[node name="Food" type="Area2D" unique_id=1697625100]
+scale = Vector2(10, 10)
+script = ExtResource("1_xven1")
+
+[node name="Image" type="Sprite2D" parent="." unique_id=791999354]
+
+[node name="Hitbox" type="CollisionShape2D" parent="." unique_id=1327150363]
+shape = SubResource("RectangleShape2D_2glmo")
+
+[connection signal="area_entered" from="." to="." method="_on_area_entered"]
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]

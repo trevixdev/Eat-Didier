@@ -1,0 +1,78 @@
+[gd_scene format=3 uid="uid://brd5hnxe5qo4v"]
+
+[ext_resource type="Script" uid="uid://c8d3vd3d277pp" path="res://scripts/restart.gd" id="1_7dg1w"]
+[ext_resource type="FontFile" uid="uid://bpuhep0se3ctx" path="res://font.ttf" id="1_q5shd"]
+[ext_resource type="Texture2D" uid="uid://2cp6b5le53ti" path="res://AywenCoin.png" id="3_lyatw"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_w5w8p"]
+bg_color = Color(1, 0, 0.086104214, 0.261)
+
+[node name="GameOver" type="Control" unique_id=280965446]
+layout_mode = 3
+anchors_preset = 0
+script = ExtResource("1_7dg1w")
+
+[node name="Panel" type="Panel" parent="." unique_id=298718110]
+layout_mode = 1
+offset_left = 1.0
+offset_top = -3.0
+offset_right = 1149.0
+offset_bottom = 648.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_w5w8p")
+
+[node name="Label" type="Label" parent="." unique_id=2112585659]
+layout_mode = 0
+offset_left = 107.0
+offset_top = 9.0
+offset_right = 1058.0
+offset_bottom = 314.0
+theme_override_fonts/font = ExtResource("1_q5shd")
+theme_override_font_sizes/font_size = 175
+text = "Game Over !"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="MenuButton" type="Button" parent="." unique_id=516345244]
+layout_mode = 0
+offset_left = 466.0
+offset_top = 432.0
+offset_right = 711.0
+offset_bottom = 518.0
+theme_override_fonts/font = ExtResource("1_q5shd")
+theme_override_font_sizes/font_size = 50
+text = "Menu
+"
+
+[node name="RestartButton" type="Button" parent="." unique_id=1999449158]
+layout_mode = 0
+offset_left = 471.0
+offset_top = 326.0
+offset_right = 716.0
+offset_bottom = 412.0
+theme_override_fonts/font = ExtResource("1_q5shd")
+theme_override_font_sizes/font_size = 50
+text = "Rejouer
+"
+
+[node name="Coins" type="Label" parent="." unique_id=1844030679]
+layout_mode = 0
+offset_left = 546.0
+offset_top = 524.0
+offset_right = 666.0
+offset_bottom = 619.0
+theme_override_fonts/font = ExtResource("1_q5shd")
+theme_override_font_sizes/font_size = 30
+text = "+0
++0💀"
+
+[node name="TextureRect" type="TextureRect" parent="Coins" unique_id=865388824]
+layout_mode = 0
+offset_left = 69.0
+offset_top = 5.0
+offset_right = 130.0
+offset_bottom = 72.0
+scale = Vector2(0.56, 0.56)
+texture = ExtResource("3_lyatw")
+
+[connection signal="pressed" from="MenuButton" to="." method="_on_menu_button_pressed"]
+[connection signal="pressed" from="RestartButton" to="." method="_on_restart_button_pressed"]

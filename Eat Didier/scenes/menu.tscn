@@ -1,0 +1,227 @@
+[gd_scene format=3 uid="uid://bp6yuvjusorjh"]
+
+[ext_resource type="Script" uid="uid://dnw4vdpawcpqs" path="res://scripts/menu.gd" id="1_vjb58"]
+[ext_resource type="Texture2D" uid="uid://b5rhog55sn5ho" path="res://menu_background.webp" id="1_yqeox"]
+[ext_resource type="PackedScene" uid="uid://wp88xjfgj474" path="res://scenes/money_display.tscn" id="3_con2f"]
+[ext_resource type="Texture2D" uid="uid://cyuyfn88dbiua" path="res://shop.png" id="3_g3eks"]
+[ext_resource type="FontFile" uid="uid://bpuhep0se3ctx" path="res://font.ttf" id="4_mhnvy"]
+[ext_resource type="Texture2D" uid="uid://2cp6b5le53ti" path="res://AywenCoin.png" id="5_4ytvr"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_con2f"]
+texture = ExtResource("1_yqeox")
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_vjb58"]
+bg_color = Color(0.99999684, 0.4814524, 0.22884533, 1)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+shadow_color = Color(0.99420637, 0.9638168, 0.9522223, 0.6)
+shadow_size = 20
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_con2f"]
+bg_color = Color(1, 0.627451, 0.46666667, 1)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+shadow_color = Color(0.99420637, 0.9638168, 0.9522223, 0.6)
+shadow_size = 20
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_mhnvy"]
+bg_color = Color(0.7019608, 0.2784314, 0, 1)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+shadow_color = Color(0.99420637, 0.9638168, 0.9522223, 0.6)
+shadow_size = 20
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_4h3mk"]
+bg_color = Color(1, 0.48235294, 0.22745098, 1)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+shadow_color = Color(0.99420637, 0.9638168, 0.9522223, 0.6)
+shadow_size = 20
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_4ytvr"]
+bg_color = Color(1, 0.627451, 0.46666667, 1)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+shadow_color = Color(0.99420637, 0.9638168, 0.9522223, 0.6)
+shadow_size = 20
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_g3eks"]
+bg_color = Color(0.7019608, 0.2784314, 0, 1)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+shadow_color = Color(0.99420637, 0.9638168, 0.9522223, 0.6)
+shadow_size = 20
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_v86rl"]
+bg_color = Color(3.0322374e-06, 0.7258433, 0.18661419, 1)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_13sgg"]
+bg_color = Color(1.0877549e-05, 0.9749344, 0.265973, 1)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_i6lef"]
+bg_color = Color(2.382472e-06, 0.344299, 0.06943961, 1)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+
+[node name="Menu" type="Control" unique_id=2042011595]
+layout_mode = 3
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 4
+script = ExtResource("1_vjb58")
+
+[node name="Panel" type="Panel" parent="." unique_id=2046498669]
+layout_mode = 1
+offset_left = -575.0
+offset_top = -329.0
+offset_right = 582.0
+offset_bottom = 332.0
+theme_override_styles/panel = SubResource("StyleBoxTexture_con2f")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=686888480]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = 116.0
+offset_top = -64.0
+offset_right = 359.0
+offset_bottom = 66.0
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(1.7999995, 1.7999995)
+theme_override_constants/separation = 20
+
+[node name="ShopButton" type="Button" parent="VBoxContainer" unique_id=1337148759]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.875, 0.875, 0.875, 1)
+theme_override_colors/font_pressed_color = Color(1, 1, 1, 1)
+theme_override_colors/font_hover_color = Color(0.95, 0.95, 0.95, 1)
+theme_override_font_sizes/font_size = 40
+theme_override_styles/normal = SubResource("StyleBoxFlat_vjb58")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_con2f")
+theme_override_styles/hover = SubResource("StyleBoxFlat_mhnvy")
+text = " "
+
+[node name="TextureRect" type="TextureRect" parent="VBoxContainer/ShopButton" unique_id=1272725585]
+layout_mode = 0
+offset_left = 93.33336
+offset_top = 6.1111126
+offset_right = 755.3334
+offset_bottom = 469.1111
+scale = Vector2(0.08888827, 0.08888827)
+texture = ExtResource("3_g3eks")
+
+[node name="PlayButton" type="Button" parent="VBoxContainer" unique_id=1283542139]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.875, 0.875, 0.875, 1)
+theme_override_colors/font_pressed_color = Color(1, 1, 1, 1)
+theme_override_colors/font_hover_color = Color(0.95, 0.95, 0.95, 1)
+theme_override_font_sizes/font_size = 40
+theme_override_styles/normal = SubResource("StyleBoxFlat_4h3mk")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_4ytvr")
+theme_override_styles/hover = SubResource("StyleBoxFlat_g3eks")
+text = "▶"
+
+[node name="SkinImage" type="TextureRect" parent="." unique_id=1661610950]
+layout_mode = 0
+offset_left = -527.9999
+offset_top = -237.0
+offset_right = -451.99988
+offset_bottom = -146.0
+scale = Vector2(5, 5)
+
+[node name="BestScore" type="Label" parent="." unique_id=1963734595]
+layout_mode = 0
+offset_left = -567.0
+offset_top = -329.0
+offset_right = -277.0
+offset_bottom = -252.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("4_mhnvy")
+theme_override_font_sizes/font_size = 50
+text = "Best Score: 0"
+
+[node name="Label" type="Label" parent="." unique_id=731783995]
+layout_mode = 0
+offset_left = -556.0
+offset_top = 259.0
+offset_right = -2.0
+offset_bottom = 336.0
+scale = Vector2(0.71999985, 0.71999985)
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_fonts/font = ExtResource("4_mhnvy")
+theme_override_font_sizes/font_size = 50
+text = "multiplicateur de kills : 1"
+
+[node name="MultiplicatorButton" type="Button" parent="Label" unique_id=365836540]
+layout_mode = 0
+offset_left = 588.72253
+offset_top = 17.739132
+offset_right = 652.72253
+offset_bottom = 71.739136
+theme_override_fonts/font = ExtResource("4_mhnvy")
+theme_override_font_sizes/font_size = 30
+theme_override_styles/normal = SubResource("StyleBoxFlat_v86rl")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_13sgg")
+theme_override_styles/hover = SubResource("StyleBoxFlat_i6lef")
+text = "+"
+
+[node name="Price" type="Label" parent="Label" unique_id=2032958988]
+layout_mode = 0
+offset_left = 6.9444447
+offset_top = -65.2778
+offset_right = 34.944447
+offset_bottom = 11.7221985
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_fonts/font = ExtResource("4_mhnvy")
+theme_override_font_sizes/font_size = 50
+text = "0"
+
+[node name="TextureRect" type="TextureRect" parent="Label/Price" unique_id=1123767472]
+layout_mode = 0
+offset_left = 129.1668
+offset_top = 2.777832
+offset_right = 205.55563
+offset_bottom = 75.00012
+texture = ExtResource("5_4ytvr")
+
+[node name="MoneyDisplay" parent="." unique_id=51668300 instance=ExtResource("3_con2f")]
+layout_mode = 0
+offset_left = 427.0
+offset_top = -324.0
+offset_right = 427.0
+offset_bottom = -324.0
+
+[connection signal="pressed" from="VBoxContainer/ShopButton" to="." method="_on_shop_button_pressed"]
+[connection signal="pressed" from="VBoxContainer/PlayButton" to="." method="_on_play_button_pressed"]
+[connection signal="pressed" from="Label/MultiplicatorButton" to="." method="_on_multiplicator_button_pressed"]
